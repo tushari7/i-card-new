@@ -1,6 +1,10 @@
-import React from 'react';
+import React, { Suspense } from 'react';
 import IDCardCreatorShell from './components/IDCardCreatorShell';
 
 export default function IDCardCreatorPage() {
-  return <IDCardCreatorShell />;
+  return (
+    <Suspense fallback={<div className="h-screen bg-background" />}>
+      <IDCardCreatorShell />
+    </Suspense>
+  );
 }
